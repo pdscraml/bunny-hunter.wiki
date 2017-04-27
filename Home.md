@@ -30,8 +30,7 @@ Alvar manager takes care of Alvar marker discovery and waypoint tracking.  Disco
 
 # Egg Detect
 By Akhil Kurup
-
-# Navigation
+Each iteration of loop search basket for different colored egg based on config parameters for each color.  Calibration on one basket may have lower accuracy on another basket from varying lighting conditions.
 
 # Map Checking
 By Phillip Scramlin
